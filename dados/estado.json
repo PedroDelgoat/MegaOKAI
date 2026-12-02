@@ -1,8 +1,27 @@
 {
-  "executado_em_utc": "2026-11-30 20:39",
-  "data_referencia": "2026-11-30",
-  "inclui_fecho_da_data_referencia": true,
+  "executado_em_utc": "2026-12-02 05:14",
+  "data_referencia": "2026-12-02",
+  "inclui_fecho_da_data_referencia": false,
   "nota": "São usados fechos de dias anteriores à data_referencia; depois das 17:45 de Berlim, num dia útil, também o dessa data. Quando o Yahoo não publica o fecho diário de um dia útil recente, usa-se o último preço horário desse dia como fecho aproximado (ver avisos).",
   "data_inicio_simulacao": "2026-10-20",
-  "avisos": []
+  "avisos": [
+    "VUAA.MI: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (132,02) como fecho aproximado",
+    "VWCE.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (169,66) como fecho aproximado",
+    "VWRL.AS: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (163,92) como fecho aproximado",
+    "MBG.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (38,56) como fecho aproximado",
+    "PHM.MC: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (59,20) como fecho aproximado",
+    "IFX.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (45,32) como fecho aproximado",
+    "ASML.AS: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (1210,40) como fecho aproximado",
+    "BAYN.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (53,96) como fecho aproximado",
+    "SAP.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (189,52) como fecho aproximado",
+    "SIE.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (258,55) como fecho aproximado",
+    "MC.PA: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (397,40) como fecho aproximado",
+    "MSF.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (439,85) como fecho aproximado",
+    "BNP.PA: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (92,78) como fecho aproximado",
+    "TTE.PA: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (80,39) como fecho aproximado",
+    "NVD.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (145,14) como fecho aproximado",
+    "BBVA.MC: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (22,29) como fecho aproximado",
+    "LHA.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (8,59) como fecho aproximado",
+    "ADS.DE: fecho diário de 2026-12-01 em falta no Yahoo; usado o último preço horário (171,45) como fecho aproximado"
+  ]
 }
