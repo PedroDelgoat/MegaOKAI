@@ -103,6 +103,11 @@
       "ticker_yahoo": "ADS.DE",
       "nome": "adidas AG",
       "tipo": "Ação"
+    },
+    {
+      "ticker_yahoo": "AIR.PA",
+      "nome": "Airbus",
+      "tipo": "Ação"
     }
   ],
   "noticias": {
