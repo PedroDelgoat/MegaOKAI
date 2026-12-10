@@ -108,6 +108,11 @@
       "ticker_yahoo": "AIR.PA",
       "nome": "Airbus",
       "tipo": "Ação"
+    },
+    {
+      "ticker_yahoo": "ALV.DE",
+      "nome": "Allianz",
+      "tipo": "Ação"
     }
   ],
   "noticias": {
