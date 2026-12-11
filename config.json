@@ -113,6 +113,12 @@
       "ticker_yahoo": "ALV.DE",
       "nome": "Allianz",
       "tipo": "Ação"
+    },
+    {
+      "ticker_yahoo": "SXR8.DE",
+      "nome": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+      "tipo": "ETF",
+      "papel": "base"
     }
   ],
   "noticias": {
