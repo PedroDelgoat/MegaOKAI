@@ -22,7 +22,7 @@ O script não fala com a Trading 212, não decide o que comprar e não manda ema
 
 ## Como funciona
 
-1. No `config.json` estão os tickers do Yahoo e o benchmark (`VWCE.DE`, 600€ na `data_inicio` + 600€ por mês).
+1. No `config.json` estão os tickers do Yahoo e o benchmark (`SXR8.DE`, S&P 500 em EUR desde 11/12/2026; antes `VWCE.DE`; 600€ na `data_inicio` + 600€ por mês).
 2. O GitHub Actions corre o script todos os dias às 08:00 UTC. Também podes ir a **Actions → Recolha semanal → Run workflow** e disparar à mão (escolhe o branch `empresa`).
 3. O script escreve em `dados/` e o workflow só faz commit dessa pasta.
 4. Quem lê os dados (o Analista, por exemplo) começa pelo `dados/estado.json`. Se a `data_referencia` tiver mais de quatro dias ou houver `avisos`, o snapshot está velho ou falhou qualquer coisa.
@@ -35,7 +35,7 @@ Num dia útil, a partir das **17:45 de Berlim** (15 minutos depois do fecho regu
 
 ### Benchmark com reforços
 
-O benchmark é uma carteira automática só de VWCE que recebe o mesmo capital desbloqueado que a empresa:
+O benchmark é uma carteira automática só de SXR8 (S&P 500 em EUR; até 11/12/2026 era VWCE, com o histórico guardado em `dados/benchmark_vwce_ate_2026-12-11.csv`) que recebe o mesmo capital desbloqueado que a empresa:
 
 - **Tranche inicial:** `montante_inicial_eur` (600€) comprados ao fecho oficial da `data_inicio` (20/10/2026).
 - **Reforços:** `reforco_mensal_eur` (600€) no início de cada mês a partir de `inicio_reforcos` (2026-11), cada um comprado ao fecho oficial do primeiro dia de negociação do mês (em novembro de 2026 é 2/11). Em novembro o total entregue passa a 1.200€ (600€ iniciais + 600€ de reforço).
@@ -98,7 +98,7 @@ Isto está definido nos prompts dos bots; o script só calcula o benchmark:
 - Sessões de hora a hora nos dias úteis, das 8h às 20h de Lisboa, só nos mercados abertos (Europa das 8h às 16h30, EUA das 14h30 às 21h)
 - Limites de risco: stop-loss em todas as posições, e nunca capital não desbloqueado nem alavancagem
 - O Gestor decide compras e vendas de forma autónoma, sempre com justificação escrita
-- Benchmark: VWCE com os mesmos reforços do capital desbloqueado (não depende da composição da carteira)
+- Benchmark: SXR8 (S&P 500 em EUR, regra 4k, desde 11/12/2026; antes VWCE) com os mesmos reforços do capital desbloqueado (não depende da composição da carteira)
 - **Só** conta prática da Trading 212
 
 ## Licença

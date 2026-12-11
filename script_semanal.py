@@ -4,7 +4,7 @@ Recolha semanal de dados para a empresa fictícia de investimento.
 
 Faz só três coisas:
   1. Fechos oficiais dos instrumentos acompanhados  -> dados/precos.csv
-  2. Benchmark VWCE com reforços mensais (reconstruído do zero em cada execução)
+  2. Benchmark (S&P 500 em EUR, SXR8.DE) com reforços mensais (reconstruído do zero em cada execução)
                                                     -> dados/benchmark.csv
                                                     -> dados/benchmark_reforcos.csv
   3. Notícias recentes (Google News RSS)            -> dados/noticias.csv
@@ -334,7 +334,10 @@ def atualizar_benchmark(cfg, hoje, cache):
     antigas = {}
     if caminho_tr.exists():
         with open(caminho_tr, encoding="utf-8") as f:
-            antigas = {r["data_compra"]: r for r in csv.DictReader(f)}
+            # Só conta o que foi registado para o mesmo ticker: se o benchmark mudar de
+            # instrumento, as compras são recalculadas desde o início.
+            antigas = {r["data_compra"]: r for r in csv.DictReader(f)
+                       if r.get("ticker_yahoo", t) == t}
     tranches = fixar_tranches(tranches, antigas)
 
     linhas = []

@@ -2,11 +2,11 @@
   "_nota": "Sufixos Yahoo: .DE = Xetra, .AS = Amesterdão, .MI = Milão, .MC = Madrid. data_inicio = dia da primeira compra (o benchmark compra ao fecho oficial desse dia). 'instrumentos' é opcional.",
   "data_inicio": "2026-10-20",
   "benchmark": {
-    "ticker_yahoo": "VWCE.DE",
+    "ticker_yahoo": "SXR8.DE",
     "montante_inicial_eur": 600,
     "reforco_mensal_eur": 600,
     "inicio_reforcos": "2026-11",
-    "_nota": "600€ iniciais + 600€ no início de cada mês a partir de inicio_reforcos (novembro = 1.200€ no total). Cada reforço compra ao fecho do 1.º dia de negociação do mês. A reserva de 4.800€ nunca entra."
+    "_nota": "Desde 11/12/2026 (regra 4k) o benchmark é o S&P 500 em EUR (SXR8.DE), recalculado desde o início: 600€ a 20/10/2026 + 600€ no início de cada mês a partir de inicio_reforcos, comprados ao fecho do 1.º dia de negociação do mês. A reserva nunca entra. O histórico com o VWCE.DE está em dados/benchmark_vwce_ate_2026-12-11.csv."
   },
   "instrumentos": [
     {
