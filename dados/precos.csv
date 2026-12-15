@@ -1,23 +1,23 @@
 ticker_yahoo,nome,tipo,moeda,data_fecho,fecho,var_semana_pct,var_desde_inicio_pct,nota
-VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-11,127.96,-2.27,-3.77,
-VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-11,165.0,-2.34,-3.15,
-VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-11,159.46,-2.22,-3.11,
-MBG.DE,Mercedes-Benz Group AG,Ação,EUR,2026-12-11,36.72,-2.03,-11.22,
-PHM.MC,Pharma Mar SA,Ação,EUR,2026-12-11,54.6,-9.23,-21.16,
-IFX.DE,Infineon Technologies AG,Ação,EUR,2026-12-11,45.415,-3.43,-12.73,
-ASML.AS,ASML Holding NV,Ação,EUR,2026-12-11,1214.8,-1.64,-16.53,
-BAYN.DE,Bayer AG,Ação,EUR,2026-12-11,53.36,-3.4,22.72,
-SAP.DE,SAP SE,Ação,EUR,2026-12-11,183.12,-4.16,-9.14,
-SIE.DE,Siemens AG,Ação,EUR,2026-12-11,260.1,-2.88,-0.06,
-MC.PA,LVMH Moët Hennessy Louis Vuitton,Ação,EUR,2026-12-11,388.0,-2.18,0.32,
-MSF.DE,Microsoft Corporation,Ação,EUR,2026-12-11,410.5,-1.79,-13.18,
-BNP.PA,BNP Paribas SA,Ação,EUR,2026-12-11,91.5,-2.08,5.23,
-TTE.PA,TotalEnergies SE,Ação,EUR,2026-12-11,76.13,-5.49,-4.77,
-NVD.DE,NVIDIA Corporation,Ação,EUR,2026-12-11,117.7,-7.97,-39.05,
-XOM,Exxon Mobil,Ação,USD,2026-12-11,152.54,-6.01,-14.24,"cotado em USD, não em EUR"
-BBVA.MC,Banco Bilbao Vizcaya Argentaria,Ação,EUR,2026-12-11,21.25,-2.48,-6.35,
-LHA.DE,Deutsche Lufthansa AG,Ação,EUR,2026-12-11,9.298,5.04,27.68,
-ADS.DE,adidas AG,Ação,EUR,2026-12-11,164.85,-3.93,4.27,
-AIR.PA,Airbus,Ação,EUR,2026-12-11,202.6,0.87,4.66,
-ALV.DE,Allianz,Ação,EUR,2026-12-11,451.9,-3.34,4.7,
-SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-11,713.62,-2.29,-3.74,
+VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-14,127.79,-0.71,-3.9,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-14,164.8,-0.87,-3.26,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-14,159.24,-0.87,-3.24,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+MBG.DE,Mercedes-Benz Group AG,Ação,EUR,2026-12-14,37.44,-0.2,-9.48,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+PHM.MC,Pharma Mar SA,Ação,EUR,2026-12-14,51.35,-13.91,-25.85,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+IFX.DE,Infineon Technologies AG,Ação,EUR,2026-12-14,45.065,-0.73,-13.4,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+ASML.AS,ASML Holding NV,Ação,EUR,2026-12-14,1220.4,-0.18,-16.15,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+BAYN.DE,Bayer AG,Ação,EUR,2026-12-14,55.96,2.08,28.7,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+SAP.DE,SAP SE,Ação,EUR,2026-12-14,184.24,-2.63,-8.59,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+SIE.DE,Siemens AG,Ação,EUR,2026-12-14,260.5,-1.72,0.1,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+MC.PA,LVMH Moët Hennessy Louis Vuitton,Ação,EUR,2026-12-14,381.15,-4.47,-1.45,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+MSF.DE,Microsoft Corporation,Ação,EUR,2026-12-14,406.25,-2.62,-14.08,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+BNP.PA,BNP Paribas SA,Ação,EUR,2026-12-14,92.02,-2.36,5.83,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+TTE.PA,TotalEnergies SE,Ação,EUR,2026-12-14,76.04,-6.18,-4.88,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+NVD.DE,NVIDIA Corporation,Ação,EUR,2026-12-14,118.98,-0.93,-38.38,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+XOM,Exxon Mobil,Ação,USD,2026-12-14,151.23,-6.73,-14.97,"cotado em USD, não em EUR"
+BBVA.MC,Banco Bilbao Vizcaya Argentaria,Ação,EUR,2026-12-14,21.19,-3.15,-6.61,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+LHA.DE,Deutsche Lufthansa AG,Ação,EUR,2026-12-14,9.096,2.92,24.91,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+ADS.DE,adidas AG,Ação,EUR,2026-12-14,162.95,-5.43,3.07,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+AIR.PA,Airbus,Ação,EUR,2026-12-14,200.45,1.0,3.55,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+ALV.DE,Allianz,Ação,EUR,2026-12-14,454.3,-3.67,5.26,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-14,712.64,-0.74,-3.87,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
