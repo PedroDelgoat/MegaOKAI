@@ -1,7 +1,7 @@
 ticker_yahoo,nome,tipo,moeda,data_fecho,fecho,var_semana_pct,var_desde_inicio_pct,nota
-VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-21,132.85,4.18,-0.09,
-VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-21,169.78,3.2,-0.34,
-VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-21,163.4,2.79,-0.72,
+VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-21,132.95,4.26,-0.02,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-21,169.82,3.22,-0.32,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
+VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-21,163.48,2.84,-0.67,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
 MBG.DE,Mercedes-Benz Group AG,Ação,EUR,2026-12-21,38.04,1.75,-8.03,
 PHM.MC,Pharma Mar SA,Ação,EUR,2026-12-21,52.45,1.84,-24.26,
 IFX.DE,Infineon Technologies AG,Ação,EUR,2026-12-21,49.795,10.91,-4.31,
@@ -14,10 +14,10 @@ MSF.DE,Microsoft Corporation,Ação,EUR,2026-12-21,434.0,6.84,-8.21,
 BNP.PA,BNP Paribas SA,Ação,EUR,2026-12-21,93.27,1.66,7.27,
 TTE.PA,TotalEnergies SE,Ação,EUR,2026-12-21,77.95,2.57,-2.49,
 NVD.DE,NVIDIA Corporation,Ação,EUR,2026-12-21,132.08,11.74,-31.6,
-XOM,Exxon Mobil,Ação,USD,2026-12-21,155.42,2.77,-12.62,"cotado em USD, não em EUR"
+XOM,Exxon Mobil,Ação,USD,2026-12-21,155.9,3.09,-12.35,"cotado em USD, não em EUR"
 BBVA.MC,Banco Bilbao Vizcaya Argentaria,Ação,EUR,2026-12-21,21.29,0.85,-6.17,
 LHA.DE,Deutsche Lufthansa AG,Ação,EUR,2026-12-21,8.8,-2.96,20.85,
 ADS.DE,adidas AG,Ação,EUR,2026-12-21,161.15,-1.38,1.93,
 AIR.PA,Airbus,Ação,EUR,2026-12-21,207.25,3.37,7.06,
 ALV.DE,Allianz,Ação,EUR,2026-12-21,467.3,3.09,8.27,
-SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-21,741.16,4.19,-0.02,
+SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-21,741.36,4.22,0.0,fecho aproximado (último preço horário; fecho diário em falta no Yahoo)
