@@ -1,6 +1,6 @@
 {
-  "executado_em_utc": "2026-12-23 15:22",
-  "data_referencia": "2026-12-23",
+  "executado_em_utc": "2026-12-24 15:16",
+  "data_referencia": "2026-12-24",
   "inclui_fecho_da_data_referencia": false,
   "nota": "São usados fechos de dias anteriores à data_referencia; depois das 17:45 de Berlim, num dia útil, também o dessa data. Quando o Yahoo não publica o fecho diário de um dia útil recente, usa-se o último preço horário desse dia como fecho aproximado (ver avisos).",
   "data_inicio_simulacao": "2026-10-20",
@@ -11,8 +11,8 @@
     "VWCE.DE: fecho diário de 2026-12-21 em falta no Yahoo; usado o último preço horário (169,82) como fecho aproximado",
     "VWRL.AS: fecho diário de 2026-12-18 em falta no Yahoo; usado o último preço horário (162,90) como fecho aproximado",
     "VWRL.AS: fecho diário de 2026-12-21 em falta no Yahoo; usado o último preço horário (163,48) como fecho aproximado",
-    "XOM: fecho diário de 2026-12-22 em falta no Yahoo; usado o último preço horário (158,69) como fecho aproximado",
     "SXR8.DE: fecho diário de 2026-12-18 em falta no Yahoo; usado o último preço horário (737,92) como fecho aproximado",
-    "SXR8.DE: fecho diário de 2026-12-21 em falta no Yahoo; usado o último preço horário (741,36) como fecho aproximado"
+    "SXR8.DE: fecho diário de 2026-12-21 em falta no Yahoo; usado o último preço horário (741,36) como fecho aproximado",
+    "notícias 'FTSE All-World ETF': erro (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=FTSE+All-World+ETF+when:7d&hl=en-US&gl=US&ceid=US:en)"
   ]
 }
