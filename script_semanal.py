@@ -180,7 +180,7 @@ def recolher_precos(cfg, hoje, incluir_hoje=False):
     desde = min(inicio, hoje - timedelta(days=14)) - timedelta(days=7)
     esperado = hoje if incluir_hoje else dia_util_anterior(hoje)
     campos = ["ticker_yahoo", "nome", "tipo", "moeda", "data_fecho", "fecho",
-              "var_semana_pct", "var_desde_inicio_pct", "nota"]
+              "data_ref_semana", "var_semana_pct", "var_desde_inicio_pct", "nota"]
     linhas, cache, sucessos = [], {}, 0
 
     # `instrumentos` é opcional: sem ele o script trata só do ticker do benchmark.
@@ -204,7 +204,9 @@ def recolher_precos(cfg, hoje, incluir_hoje=False):
             notas.append(f"fecho desatualizado (esperado {esperado.isoformat()})")
         if ultimo[0] in APROXIMADOS.get(t, {}):
             notas.append("fecho aproximado (último preço horário; fecho diário em falta no Yahoo)")
-        semana = fecho_em_ou_antes(fechos, ultimo[0] - timedelta(days=7))
+        # Último fecho da semana civil anterior (domingo anterior à semana de `ultimo[0]`).
+        fim_semana_anterior = ultimo[0] - timedelta(days=ultimo[0].weekday() + 1)
+        semana = fecho_em_ou_antes(fechos, fim_semana_anterior)
         arranque = fecho_em_ou_depois(fechos, inicio) if inicio <= ultimo[0] else None
         m = moeda(t)
         if m not in ("EUR", ""):
@@ -214,6 +216,7 @@ def recolher_precos(cfg, hoje, incluir_hoje=False):
             "moeda": m,
             "data_fecho": ultimo[0].isoformat(),
             "fecho": round(ultimo[1], 4),
+            "data_ref_semana": semana[0].isoformat() if semana else "",
             "var_semana_pct": pct(ultimo[1], semana[1] if semana else None),
             "var_desde_inicio_pct": pct(ultimo[1], arranque[1] if arranque else None),
             "nota": "; ".join(notas),
