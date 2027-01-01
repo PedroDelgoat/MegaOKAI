@@ -1,23 +1,23 @@
 ticker_yahoo,nome,tipo,moeda,data_fecho,fecho,data_ref_semana,var_semana_pct,var_desde_inicio_pct,nota
-VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-30,134.55,2026-12-23,1.03,1.19,
-VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-30,173.14,2026-12-23,1.63,1.63,
-VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-30,165.6,2026-12-24,0.38,0.62,
-MBG.DE,Mercedes-Benz Group AG,Ação,EUR,2026-12-30,39.9,2026-12-23,0.3,-3.53,
-PHM.MC,Pharma Mar SA,Ação,EUR,2026-12-30,53.15,2026-12-24,-1.57,-23.25,
-IFX.DE,Infineon Technologies AG,Ação,EUR,2026-12-30,49.435,2026-12-23,0.44,-5.01,
-ASML.AS,ASML Holding NV,Ação,EUR,2026-12-30,1294.6,2026-12-24,1.79,-11.05,
-BAYN.DE,Bayer AG,Ação,EUR,2026-12-30,55.74,2026-12-23,-0.18,28.2,
-SAP.DE,SAP SE,Ação,EUR,2026-12-30,195.5,2026-12-23,3.05,-3.0,
-SIE.DE,Siemens AG,Ação,EUR,2026-12-30,266.65,2026-12-23,1.18,2.46,
-MC.PA,LVMH Moët Hennessy Louis Vuitton,Ação,EUR,2026-12-30,370.75,2026-12-24,-0.66,-4.14,
-MSF.DE,Microsoft Corporation,Ação,EUR,2026-12-30,436.35,2026-12-23,1.9,-7.71,
-BNP.PA,BNP Paribas SA,Ação,EUR,2026-12-30,97.03,2026-12-24,1.59,11.59,
-TTE.PA,TotalEnergies SE,Ação,EUR,2026-12-30,80.69,2026-12-24,2.28,0.94,
-NVD.DE,NVIDIA Corporation,Ação,EUR,2026-12-30,132.76,2026-12-23,4.27,-31.25,
-XOM,Exxon Mobil,Ação,USD,2026-12-30,161.81,2026-12-24,1.03,-9.02,"cotado em USD, não em EUR"
-BBVA.MC,Banco Bilbao Vizcaya Argentaria,Ação,EUR,2026-12-30,21.89,2026-12-24,0.37,-3.53,
-LHA.DE,Deutsche Lufthansa AG,Ação,EUR,2026-12-30,8.976,2026-12-23,0.49,23.26,
-ADS.DE,adidas AG,Ação,EUR,2026-12-30,165.5,2026-12-23,1.75,4.68,
-AIR.PA,Airbus,Ação,EUR,2026-12-30,209.55,2026-12-24,-0.31,8.25,
-ALV.DE,Allianz,Ação,EUR,2026-12-30,486.4,2026-12-23,0.79,12.7,
-SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-30,755.94,2026-12-23,1.78,1.97,
+VUAA.MI,Vanguard S&P 500 UCITS ETF (Acc),ETF,EUR,2026-12-30,134.55,2026-12-23,1.03,1.19,fecho desatualizado (esperado 2026-12-31)
+VWCE.DE,Vanguard FTSE All-World UCITS ETF (Acc),ETF,EUR,2026-12-30,173.14,2026-12-23,1.63,1.63,fecho desatualizado (esperado 2026-12-31)
+VWRL.AS,Vanguard FTSE All-World UCITS ETF (Dist),ETF,EUR,2026-12-31,164.94,2026-12-24,-0.02,0.22,
+MBG.DE,Mercedes-Benz Group AG,Ação,EUR,2026-12-30,39.9,2026-12-23,0.3,-3.53,fecho desatualizado (esperado 2026-12-31)
+PHM.MC,Pharma Mar SA,Ação,EUR,2026-12-31,53.45,2026-12-24,-1.02,-22.82,
+IFX.DE,Infineon Technologies AG,Ação,EUR,2026-12-30,49.435,2026-12-23,0.44,-5.01,fecho desatualizado (esperado 2026-12-31)
+ASML.AS,ASML Holding NV,Ação,EUR,2026-12-31,1290.2,2026-12-24,1.45,-11.35,
+BAYN.DE,Bayer AG,Ação,EUR,2026-12-30,55.74,2026-12-23,-0.18,28.2,fecho desatualizado (esperado 2026-12-31)
+SAP.DE,SAP SE,Ação,EUR,2026-12-30,195.5,2026-12-23,3.05,-3.0,fecho desatualizado (esperado 2026-12-31)
+SIE.DE,Siemens AG,Ação,EUR,2026-12-30,266.65,2026-12-23,1.18,2.46,fecho desatualizado (esperado 2026-12-31)
+MC.PA,LVMH Moët Hennessy Louis Vuitton,Ação,EUR,2026-12-31,367.45,2026-12-24,-1.54,-4.99,
+MSF.DE,Microsoft Corporation,Ação,EUR,2026-12-30,436.35,2026-12-23,1.9,-7.71,fecho desatualizado (esperado 2026-12-31)
+BNP.PA,BNP Paribas SA,Ação,EUR,2026-12-31,96.64,2026-12-24,1.18,11.14,
+TTE.PA,TotalEnergies SE,Ação,EUR,2026-12-31,80.45,2026-12-24,1.98,0.64,
+NVD.DE,NVIDIA Corporation,Ação,EUR,2026-12-30,132.76,2026-12-23,4.27,-31.25,fecho desatualizado (esperado 2026-12-31)
+XOM,Exxon Mobil,Ação,USD,2026-12-31,163.73,2026-12-24,2.23,-7.94,"cotado em USD, não em EUR"
+BBVA.MC,Banco Bilbao Vizcaya Argentaria,Ação,EUR,2026-12-31,21.9,2026-12-24,0.41,-3.48,
+LHA.DE,Deutsche Lufthansa AG,Ação,EUR,2026-12-30,8.976,2026-12-23,0.49,23.26,fecho desatualizado (esperado 2026-12-31)
+ADS.DE,adidas AG,Ação,EUR,2026-12-30,165.5,2026-12-23,1.75,4.68,fecho desatualizado (esperado 2026-12-31)
+AIR.PA,Airbus,Ação,EUR,2026-12-31,209.45,2026-12-24,-0.36,8.2,
+ALV.DE,Allianz,Ação,EUR,2026-12-30,486.4,2026-12-23,0.79,12.7,fecho desatualizado (esperado 2026-12-31)
+SXR8.DE,iShares Core S&P 500 UCITS ETF USD (Acc),ETF,EUR,2026-12-30,755.94,2026-12-23,1.78,1.97,fecho desatualizado (esperado 2026-12-31)

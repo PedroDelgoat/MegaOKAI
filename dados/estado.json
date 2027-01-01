@@ -1,8 +1,22 @@
 {
-  "executado_em_utc": "2026-12-31 15:53",
-  "data_referencia": "2026-12-31",
+  "executado_em_utc": "2027-01-01 16:14",
+  "data_referencia": "2027-01-01",
   "inclui_fecho_da_data_referencia": false,
   "nota": "São usados fechos de dias anteriores à data_referencia; depois das 17:45 de Berlim, num dia útil, também o dessa data. Quando o Yahoo não publica o fecho diário de um dia útil recente, usa-se o último preço horário desse dia como fecho aproximado (ver avisos).",
   "data_inicio_simulacao": "2026-10-20",
-  "avisos": []
+  "avisos": [
+    "VUAA.MI: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "VWCE.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "MBG.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "IFX.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "BAYN.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "SAP.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "SIE.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "MSF.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "NVD.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "LHA.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "ADS.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "ALV.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)",
+    "SXR8.DE: último fecho oficial é de 2026-12-30, esperava-se 2026-12-31 (preço desatualizado ou feriado)"
+  ]
 }
